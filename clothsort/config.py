@@ -2,8 +2,10 @@
 import os
 
 # paths
-ZIP_KAGGLE = os.path.expanduser("~/Desktop/ISEC/IC/TP IC/meta3_2023138741_2023153180/archive.zip")
 PASTA = os.path.dirname(os.path.abspath(__file__))
+# archive.zip do Kaggle (nao incluido na entrega): por omissao, duas pastas acima
+# de clothsort/; noutro sitio, basta alterar esta linha
+ZIP_KAGGLE = os.path.join(PASTA, "..", "..", "archive.zip")
 DADOS = os.path.join(PASTA, "dados")
 IMAGENS = os.path.join(DADOS, "imagens")
 RESULTADOS = os.path.join(PASTA, "resultados")
