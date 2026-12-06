@@ -1,6 +1,6 @@
-tensorflow-cpu==2.21.0
-keras==3.15.1
-streamlit==1.67.0
-pandas==3.1.1
+streamlit
+tensorflow-cpu
+keras
+pandas
 pillow
 numpy
