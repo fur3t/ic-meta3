@@ -190,7 +190,12 @@ for f in ficheiros or []:
         "confiança": f"{top_prob:.1%}",
         "tempo": f"{ms:.0f} ms",
     }
-    if registo not in st.session_state.historico:
+    # o Streamlit volta a correr o script a cada clique e o tempo muda sempre,
+    # por isso a comparacao ignora o tempo (senao a mesma imagem repetia-se)
+    chave = {k: v for k, v in registo.items() if k != "tempo"}
+    ja_existe = any({k: v for k, v in r.items() if k != "tempo"} == chave
+                    for r in st.session_state.historico)
+    if not ja_existe:
         st.session_state.historico.append(registo)
 
 if st.session_state.historico:
