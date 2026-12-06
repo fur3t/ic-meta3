@@ -1,6 +1,6 @@
-streamlit
 tensorflow-cpu
 keras
+streamlit
 pandas
 pillow
 numpy
